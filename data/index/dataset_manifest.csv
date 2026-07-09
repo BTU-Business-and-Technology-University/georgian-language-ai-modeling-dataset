@@ -1,0 +1,15 @@
+layer,path,records
+wordforms,data/public/wordforms/wordforms_frequency.jsonl,256413
+verbs,data/public/verbs/verb_candidates.jsonl,47051
+sentences,data/public/sentences/sentence_units.jsonl,96449
+case_matrix,data/public/case_matrix/case_matrix_candidates.jsonl,29386
+idiom_value,data/public/idiom_value/idiom_value_candidates.jsonl,17849
+domain_terms,data/public/domain_terms/domain_terms.jsonl,37667
+measurement_quantity,data/public/measurement_quantity/measurement_quantity_units.jsonl,15689
+quote_speech,data/public/quote_speech/quote_speech_units.jsonl,10331
+ai_error_candidates,data/public/ai_error_candidates/ai_error_candidates.jsonl,34645
+article_titles,data/public/article_titles/article_titles.jsonl,88323
+core_concepts,data/public/core_concepts/core_concepts.jsonl,9270
+official_data,data/public/official_data/statistical_table_row_units.jsonl,2482
+all_units_index,data/index/all_units_index.jsonl,645555
+duplicate_families,data/index/duplicate_families.jsonl,105014

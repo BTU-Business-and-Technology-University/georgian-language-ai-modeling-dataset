@@ -1,0 +1,50 @@
+{
+  "release": "v1.1_palitra_expanded_AUDITED_FINAL",
+  "status": "clean_candidate_research_dataset_not_gold_benchmark",
+  "required_fields": [
+    "id",
+    "layer",
+    "unit_type",
+    "text_ka",
+    "normalized_text_ka",
+    "quality_level",
+    "review_status"
+  ],
+  "recommended_fields": [
+    "source_package",
+    "source_collection",
+    "source_packages",
+    "source_collections",
+    "word_count",
+    "expected_ai_error",
+    "vdi",
+    "cmi",
+    "cri",
+    "tdi",
+    "osi",
+    "air2",
+    "gidi2"
+  ],
+  "public_safety_rules": {
+    "no_full_books_or_articles": true,
+    "sentence_like_units_max_words": 25,
+    "embedded_json_text_ka": 0,
+    "bad_or_empty_text": 0,
+    "mojibake_filtered": true,
+    "exact_text_deduplication_scope": "layer + normalized_text_ka"
+  },
+  "layers": [
+    "wordforms",
+    "verbs",
+    "sentences",
+    "case_matrix",
+    "idiom_value",
+    "domain_terms",
+    "measurement_quantity",
+    "quote_speech",
+    "ai_error_candidates",
+    "article_titles",
+    "core_concepts",
+    "official_data"
+  ]
+}

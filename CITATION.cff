@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Georgian Language AI Modeling Dataset v1.1"
+message: "If you use this dataset, please cite it as below."
+type: dataset
+authors:
+  - name: "Business and Technology University (BTU)"
+    affiliation: "Business and Technology University"
+version: "1.1"
+date-released: "2026-07-07"
+repository-code: "https://github.com/BTU-Business-and-Technology-University/georgian-language-ai-modeling-dataset"
+abstract: "An open, structured and multi-layer AI-readable Georgian language dataset of approximately 12 million LLM tokens, prepared for Georgian language AI modeling, benchmark development and Georgian digital language sovereignty."
+keywords:
+  - Georgian language
+  - Georgian AI
+  - NLP
+  - benchmark
+  - language modeling
+  - digital sovereignty
+license: "CC-BY-NC-4.0"

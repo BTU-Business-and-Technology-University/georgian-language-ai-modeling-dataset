@@ -1,0 +1,15 @@
+# macOS artifacts
+.DS_Store
+._*
+__MACOSX/
+
+# Windows artifacts
+Thumbs.db
+Desktop.ini
+
+# Temp and build leftovers
+*.tmp
+*.bak
+
+# Do not commit the full dataset ZIP (published as a Release asset)
+*.zip
